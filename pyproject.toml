@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triageai"
+version = "0.1.0"
+description = "Support tickets routed with human handoff: hand-written multinomial Naive Bayes category classifier, rule-based priority and sensitive-content handoff, labelled synthetic dataset with held-out phrasings scored against a naive keyword baseline, standard library only"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["triageai"]
